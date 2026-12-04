@@ -74,7 +74,7 @@ This intentional and self-inflicted inattention to wastefulness has, in turn, fo
 
 All of which is, in itself, a very useful learning outcome from the experiment: This endeavour is *EXPENSIVE* and *RESOURCE INTENSIVE*, and *LACK OF ATTENTION* to those areas makes them compound quickly.
 
-**_If I had to summarize what I've learned in a couple of sentences: The LLMs are getting better, very fast, but for the foreseeable future, they are polymath geniuses who have the memories of a fruit fly and are incapable of seeing the forest for the trees. And throwing more money and resources at them will only get you so far._**
+**_If I had to summarize what I've learned in a few sentences: The LLMs are getting better, very fast, but for the foreseeable future, they are polymath geniuses who have the memories of a fruit fly. They are incapable of seeing the forest for the trees; only an appropriate level of human attention can accomplish that. And throwing more money and resources at them in an attempt to minimize the amount of attention needed will only get you so far._**
 
 </div>
 
